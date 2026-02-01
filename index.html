@@ -137,10 +137,8 @@
   yesBtn.addEventListener("click", () => {
     document.getElementById("question").style.display = "none";
     document.getElementById("result").style.display = "block";
+document.getElementById("song").play();
 
-    // Play song: "I Think They Call This Love"
-    document.getElementById("song").src =
-      "https://www.youtube.com/embed/aBGFkqP0CKw?autoplay=1";
 
     // Confetti
     for (let i = 0; i < 40; i++) {
